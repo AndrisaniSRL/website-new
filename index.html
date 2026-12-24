@@ -3,16 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Andrisani Servicios Sociales | Planes de sepelio y médico a domicilio en Rosario</title>
-  <meta name="description" content="Planes para grupos familiares de hasta 8 personas: sepelio, con o sin médico a domicilio. Empresa familiar de Rosario con más de 60 años.">
+  <title>Plan de sepelio en Rosario, con médico a domicilio | Andrisani</title>
+  <meta name="description" content="Plan de sepelio para tu familia en Rosario: hasta 8 personas con una sola cuota por mes, con o sin médico a domicilio. Cochería propia y atención las 24 horas.">
   <link rel="canonical" href="https://andrisani.com.ar/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="Andrisani Servicios Sociales">
-  <meta property="og:title" content="Andrisani Servicios Sociales | Planes de sepelio y médico a domicilio en Rosario">
-  <meta property="og:description" content="Planes para grupos familiares de hasta 8 personas: sepelio, con o sin médico a domicilio. Empresa familiar de Rosario con más de 60 años.">
+  <meta property="og:title" content="Plan de sepelio en Rosario, con médico a domicilio | Andrisani">
+  <meta property="og:description" content="Plan de sepelio para tu familia en Rosario: hasta 8 personas con una sola cuota por mes, con o sin médico a domicilio. Cochería propia y atención las 24 horas.">
   <meta property="og:url" content="https://andrisani.com.ar/">
-  <meta property="og:image" content="https://andrisani.com.ar/media/familia.webp">
+  <meta property="og:image" content="https://andrisani.com.ar/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abuelos sonrientes con sus dos nietos pequeños.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1f4a40">
   <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="media/favicon-16x16.png">
@@ -21,18 +25,30 @@
   <link rel="preload" href="fonts/AtkinsonHyperlegibleNext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script>
-    window.op=window.op||function(){var n=[];return new Proxy(function(){arguments.length&&n.push([].slice.call(arguments))},{get:function(t,r){return"q"===r?n:function(){n.push([r].concat([].slice.call(arguments)))}},has:function(t,r){return"q"===r}})}();
-    window.op('init', {
-      apiUrl: 'https://openpanel.andrisani.com.ar/api',
-      clientId: '35a3f11d-e254-4820-8e27-907df3795585',
-      trackScreenViews: true,
-      trackOutgoingLinks: true,
-      trackAttributes: true,
-    });
+    // Visit any page with ?notrack=1 once to stop counting this browser (staff), ?notrack=0 to undo.
+    (function () {
+      try {
+        var s = location.search;
+        if (/[?&]notrack=1/.test(s)) localStorage.setItem('notrack', '1');
+        if (/[?&]notrack=0/.test(s)) localStorage.removeItem('notrack');
+        if (localStorage.getItem('notrack')) return;
+      } catch (e) {}
+      window.op=window.op||function(){var n=[];return new Proxy(function(){arguments.length&&n.push([].slice.call(arguments))},{get:function(t,r){return"q"===r?n:function(){n.push([r].concat([].slice.call(arguments)))}},has:function(t,r){return"q"===r}})}();
+      window.op('init', {
+        apiUrl: 'https://openpanel.andrisani.com.ar/api',
+        clientId: '35a3f11d-e254-4820-8e27-907df3795585',
+        trackScreenViews: true,
+        trackOutgoingLinks: true,
+        trackAttributes: true,
+      });
+      var t = document.createElement('script');
+      t.src = 'https://openpanel.andrisani.com.ar/op1.js';
+      t.async = true;
+      document.head.appendChild(t);
+    })();
   </script>
-  <script src="https://openpanel.andrisani.com.ar/op1.js" defer async></script>
   <script type="module" src="js/site.js"></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Andrisani Servicios Sociales", "description": "Planes de sepelio y médico a domicilio para grupos familiares en Rosario.", "url": "https://andrisani.com.ar/", "logo": "https://andrisani.com.ar/media/logo-circulo.png", "image": "https://andrisani.com.ar/media/cocheria.webp", "telephone": "+54 9 341 259-6336", "email": "contacto@andrisani.com.ar", "address": {"@type": "PostalAddress", "streetAddress": "Crespo 2889", "addressLocality": "Rosario", "addressRegion": "Santa Fe", "addressCountry": "AR"}, "areaServed": "Rosario y Gran Rosario"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://andrisani.com.ar/#org", "name": "Andrisani Servicios Sociales", "description": "Planes de sepelio y médico a domicilio para grupos familiares en Rosario. Empresa familiar con más de 60 años y cochería propia.", "url": "https://andrisani.com.ar/", "logo": "https://andrisani.com.ar/media/logo-circulo.png", "image": "https://andrisani.com.ar/media/cocheria.webp", "telephone": "+54 9 341 259-6336", "email": "contacto@andrisani.com.ar", "address": {"@type": "PostalAddress", "streetAddress": "Crespo 2889", "addressLocality": "Rosario", "addressRegion": "Santa Fe", "addressCountry": "AR"}, "areaServed": [{"@type": "City", "name": "Rosario"}, {"@type": "AdministrativeArea", "name": "Gran Rosario"}], "knowsLanguage": "es", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", "name": "Planes y afiliaciones", "telephone": "+54 9 341 259-6336", "areaServed": "AR", "availableLanguage": "es"}, {"@type": "ContactPoint", "contactType": "emergency", "name": "Sepelios, las 24 horas", "telephone": "+54 341 431-5955", "areaServed": "AR", "availableLanguage": "es", "hoursAvailable": {"@type": "OpeningHoursSpecification", "opens": "00:00", "closes": "23:59", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Ir al contenido</a>
@@ -59,7 +75,7 @@
   <div class="wrap">
     <div>
       <h1>Sepelio y médico a domicilio para toda tu familia, con un solo pago por mes.</h1>
-      <p class="lead">Un plan cubre a un grupo de hasta 8 personas. Somos una empresa familiar de Rosario y la cochería también es de la familia: hace más de 60 años que acompañamos a las familias de la ciudad.</p>
+      <p class="lead">Un plan cubre a un grupo de hasta 8 personas. Somos una empresa familiar de Rosario, con cochería propia en Crespo 2889: hace más de 60 años que acompañamos a las familias de la ciudad.</p>
       <div class="hero-actions">
         <a class="btn btn-main" href="afiliate.html" data-track="signup_start">Afiliate</a>
         <a class="btn btn-line" href="https://wa.me/5493412596336" data-track="click_whatsapp">Escribinos por WhatsApp</a>
@@ -168,13 +184,15 @@
         </ul>
       </div>
       <div>
-        <h2>Planes</h2>
+        <h2>Planes e información</h2>
         <ul>
           <li><a href="servicios.html">Todos los planes</a></li>
           <li><a href="sepelios.html">Sepelio</a></li>
           <li><a href="medicodomicilio.html">Médico a domicilio</a></li>
           <li><a href="empresas.html">Convenios para organizaciones</a></li>
           <li><a href="afiliate.html">Afiliate</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+          <li><a href="que-hacer-ante-un-fallecimiento.html">Qué hacer ante un fallecimiento</a></li>
         </ul>
       </div>
     </div>

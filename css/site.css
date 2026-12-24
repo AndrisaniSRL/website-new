@@ -906,3 +906,39 @@ a:hover {
 .coverage-fixed {
   margin: 0 0 0.3rem;
 }
+
+/* Preguntas frecuentes and the step-by-step guide: one readable column. */
+
+.faq > *,
+.guide > * {
+  max-width: calc(var(--measure) + 2rem);
+}
+
+.faq-item + .faq-item {
+  margin-top: 2rem;
+}
+
+.faq h2,
+.guide-steps h2 {
+  font-size: var(--step-1);
+  margin: 0 0 0.5rem;
+}
+
+.guide-steps {
+  padding-left: 1.4rem;
+  margin: 0 0 2.5rem;
+}
+
+.guide-steps li {
+  padding-left: 0.4rem;
+}
+
+.guide-steps li + li {
+  margin-top: 2rem;
+}
+
+.guide-steps li::marker {
+  font-family: var(--serif);
+  color: var(--pine);
+  font-size: var(--step-1);
+}

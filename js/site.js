@@ -7,14 +7,32 @@ const MAX_PEOPLE = 8;
 
 // ---------- Analytics (OpenPanel). Never send personal data in events. ----------
 
+// Every event says which page it came from, so dashboards can tell which pages bring contacts.
+const PAGE = location.pathname.replace(/\/index\.html$/, "/");
+
 function track(name, props = {}) {
-  if (typeof window.op === "function") window.op("track", name, props);
+  if (typeof window.op === "function") window.op("track", name, { page: PAGE, ...props });
+}
+
+// Where on the page a click happened: the callbar, the urgent band, the footer...
+const PLACES = [
+  [".callbar", "callbar"],
+  [".urgent", "urgent"],
+  [".site-footer", "footer"],
+  [".site-header", "header"],
+  [".builder", "builder"],
+  [".hero", "hero"],
+];
+
+function placeOf(el) {
+  const hit = PLACES.find(([selector]) => el.closest(selector));
+  return hit ? hit[1] : "content";
 }
 
 document.addEventListener("click", (event) => {
   const el = event.target.closest("[data-track]");
   if (!el) return;
-  const props = {};
+  const props = { place: placeOf(el) };
   if (el.dataset.plan) props.plan = el.dataset.plan;
   if (el.dataset.line) props.line = el.dataset.line;
   track(el.dataset.track, props);
